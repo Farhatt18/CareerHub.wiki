@@ -4,8 +4,8 @@ Greetings from CareerHub!
 
 [CareerHub]()
 
-+ [Features List](feactures-list)
-+ [Schema](schema)
++ [Feature List](Feature-List)
++ [Schema](Schema)
 + [Sample State](sample-state)
 + [Frontend Routes](frontend-routes)
 + [Backend Routes](backend-routes) 
