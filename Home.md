@@ -1,4 +1,4 @@
-Greetings from CareerHub!  a clone of LinkedIn that gives you the opportunity to connect with peers and professionals and expand your network to help you in your career.
+Greetings from CareerHub! 
 
 # CareerHub Design Documents
 
