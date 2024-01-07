@@ -1,6 +1,6 @@
 CareerHub is a clone of LinkedIn that gives you the opportunity to connect with peers and professionals and expand your network to help you in your career.
 
-# Features List
+# Feature List
 ### 1. Hosting ( 1 day )
 ### 2. User Authentication ( 2 days )
 + Users can sign up, sign in, sign out
