@@ -17,5 +17,5 @@ CareerHub is a clone of LinkedIn that gives you the opportunity to connect with 
 + Like count is displayed for each post 
 ### 7. Production Readme (0.5 days )
 ### Bonus: Search Users 
-### Bonus: Messaging
 ### Bonus: Notification
+### Bonus: Messaging
