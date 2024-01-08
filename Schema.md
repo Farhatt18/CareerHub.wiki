@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## ***`Users`***
+## ***`Users Table`***
 | column name     | data type  | details                   |
 |-----------------|------------|---------------------------|
 | id              | bigint     | not null, primary key     |
@@ -17,23 +17,41 @@
 + `has-many : posts`
 + `has-many : likes`
 
-## ***`Profile`***
-| column name     | data type  | details                        |
-|-----------------|------------|--------------------------------|
-| id              | bigint     | not null, primary key          |
-| name            | string     |                                |
-| skills          | text       |                                |
-| education       | text       |                                |
-| work_experience | text       |                                |
-| achievements    | text       |                                |
-| user_id         | bigint     | not null, foreign_key          |
+## ***`Profile Table`***
+| Column Name         | Data Type  | Details                                     |
+|----------------------|------------|---------------------------------------------|
+| id                   | BIGINT     | Primary Key                                 |
+| user_id              | BIGINT     | Unique                                      |
+| first_name           | VARCHAR(50)|                                             |
+| last_name            | VARCHAR(50)|                                             |
+| profile_picture_url  | VARCHAR(255)|                                            |
+| bio                  | TEXT       |                                             |
+| skills               | TEXT       |                                             |
+| education            | TEXT       |                                             |
+| work_experience      | TEXT       |                                             |
+| achievements         | TEXT       |                                             |
+| privacy_settings     | TEXT       |                                             |
 | created_at      | datetime   | not null                       |
 | updated_at      | datetime   | not null                       |
 
 + `user_id` references `users`
-+ `belongs_to: user`
++ `belongs_to: users`
 
-## ***`Posts`***
+## Connections Table
+
+| Column Name         | Data Type  | Details                                     |
+|----------------------|------------|---------------------------------------------|
+| id                   | BIGINT     | Primary Key                                 |
+| user_id_1            | BIGINT     |                                             |
+| user_id_2            | BIGINT     |                                             |
+| status               | VARCHAR(50)| Default 'pending'                           |
+| created_at           | datatime | Not null                                    |
+
++ `user_id_1` references `user_1`
++ `user_id_2` references `user_2`
+
+
+## ***`Posts Table`***
 | column name | data type  | details                        |
 |-------------|------------|--------------------------------|
 | id          | bigint     | not null, primary key          |
@@ -45,7 +63,8 @@
 + `author_id` references `users`
 + `belongs_to: user`
 
-## ***`Likes`***
+
+## ***`Likes Table`***
 | column name | data type  | details                        |
 |-------------|------------|--------------------------------|
 | id          | bigint     | not null, primary key          |
