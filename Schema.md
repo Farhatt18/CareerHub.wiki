@@ -20,8 +20,8 @@
 ## ***`Profile Table`***
 | Column Name         | Data Type  | Details                                     |
 |----------------------|------------|---------------------------------------------|
-| id                   | BIGINT     | Primary Key                                 |
-| user_id              | BIGINT     | Unique                                      |
+| id                   | BIGINT     | not null, Primary Key                       |
+| user_id              | BIGINT     | not null, foreign key                       |
 | first_name           | VARCHAR(50)|                                             |
 | last_name            | VARCHAR(50)|                                             |
 | profile_picture_url  | VARCHAR(255)|                                            |
@@ -31,8 +31,8 @@
 | work_experience      | TEXT       |                                             |
 | achievements         | TEXT       |                                             |
 | privacy_settings     | TEXT       |                                             |
-| created_at      | datetime   | not null                       |
-| updated_at      | datetime   | not null                       |
+| created_at           | datetime   | not null                                    |
+| updated_at           | datetime   | not null                                    |
 
 + `user_id` references `users`
 + `belongs_to: users`
@@ -41,7 +41,7 @@
 
 | Column Name         | Data Type  | Details                                     |
 |----------------------|------------|---------------------------------------------|
-| id                   | BIGINT     | Primary Key                                 |
+| id                   | BIGINT     | not null, Primary Key                       |
 | user_id_1            | BIGINT     |                                             |
 | user_id_2            | BIGINT     |                                             |
 | status               | VARCHAR(50)| Default 'pending'                           |
