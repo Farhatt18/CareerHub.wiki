@@ -4,7 +4,7 @@
    users: {
      1: {
       id: 1,
-      username: "J=john_doe",
+      username: "john_doe",
       email: "runner@example.com",
       password_digest: "hashed_password_1",
       session_token: "session_token_1",
