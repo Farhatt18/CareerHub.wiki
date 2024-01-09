@@ -79,7 +79,7 @@
       user_id: 1,
       post_id: 2,
     }
-  }
+  },
   ui: {
     loading: true/false,
     modal: true/false
