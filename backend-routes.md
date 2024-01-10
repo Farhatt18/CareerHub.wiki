@@ -1,4 +1,8 @@
-# CareerHub Backend Routes
+# HTML
+
+- `GET /` - FrontendIndex (StaticPagesController#FrontendIndex) - Static HTML page
+
+# API Endpoints
 
 ## Users
 
