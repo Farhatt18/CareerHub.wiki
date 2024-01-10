@@ -15,7 +15,13 @@
       email: "biker@example.com",
       password_digest: "hashed_password_2",
       session_token: "session_token_2",
-    }
+    },
+   20: {
+        "id": 20,
+        "fname": "Bake",
+        "lname": "Reepuff",
+        "headline": "Best Baker in NY"
+      }
   },
   work_experiences: {
       "1": {
