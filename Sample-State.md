@@ -69,7 +69,7 @@
         "grade": 4.0,
         "activities": "Volleyball",
         "description": null
-      }
+      },
   connections: {
     1: {
       id: 1,
