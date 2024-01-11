@@ -30,7 +30,6 @@
    - List of connection requests
    - `ConnectionsComponent`
       - ConnectionsIndex
-        - ConnectionItem
 
 - `/profile/:id/:posts` 
   - User's post index page
