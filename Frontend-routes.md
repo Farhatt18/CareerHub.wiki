@@ -1,5 +1,5 @@
 ## Frontend Routes
-
+### When Not logged in
 - `/`
   - `splash`
 - `/login`
@@ -11,22 +11,22 @@
 
 -`/feed`
   - `postsIndex`
-  - `postsIndexItem
+  - `postsIndexItem`
 
-- `/profile/:id` 
+-`/profile/:id` 
     - `User profile page`
-    - User's activity feed
+    - `User's activity feed`
 
-- `/profile/:id/experiences` 
-  - User's professional experiences show page
+-`/profile/:id/experiences` 
+  - `User's professional experiences show page`
 
-- `/profile/:id/connections`
+-`/profile/:id/connections`
    - `List of connection requests`
 
-- `/profile/:id/:posts` 
-  - User's post index page  
+-`/profile/:id/:posts` 
+  - `User's post index page`
 
-- `/profile/:id/:postId` 
+-`/profile/:id/:postId` 
    - `Details of a specific post`
    - `/posts/:id/comments`
 
