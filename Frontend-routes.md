@@ -37,7 +37,7 @@
   - `PostsComponent`
      -  `PostForm`
      -  `PostsIndex`
-         - `PostIndexItem`
+         - `PostItem`
 
 - `/profile/:id/:postId` 
    - Details of a specific post
