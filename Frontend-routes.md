@@ -11,43 +11,41 @@
 
 - `/feed`
   - `feedComponent`
-   - `PostForm`
-    -`PostsIndex`
-      - `PostItem`
-       - `PostDetail`
+   - `feedIndex`
 
 - `/profile/:id` 
     - User profile page
-    - User's activity feed
+    - User's activity feed(eduction, experience, skills, etc)
     - `ProfileComponent`
-      - ` PostIndex`
-        - `PostIndexitem`
+      - `ProfileForm`
+      - `ProfileIndex`
       
 - `/profile/:id/experiences` 
   - User's professional experiences show page
-  - `ExperienceComponent`
-    - `ExperienceIndex`
+  - `ExperiencesComponent`
+    - `ExperiencesIndex`
       - `ExperienceItem`
 
 - `/profile/:id/connections`
    - List of connection requests
-   - `ConnectionComponent`
+   - `ConnectionsComponent`
       - `ConnectionsIndex`
-        - `ConnectionsItem`
+        - `ConnectionItem`
 
 - `/profile/:id/:posts` 
   - User's post index page
-  - `UserPostComponent`
-     -  `UserPostsIndex`
-        - `UserPostIndexItem`
+  - `PostsComponent`
+     -  `PostForm`
+     -  `PostsIndex`
+         - `PostIndexItem`
 
 - `/profile/:id/:postId` 
    - Details of a specific post
    - `/posts/:id/comments`
    - `CommentsComponent`
-    - `CommentForm`
+     - `CommentForm`
      - `CommentIndex'
-       - `CommentItem`
+        - `CommentItem`
 
 
 
