@@ -50,6 +50,13 @@
 - `PATCH /api/posts/:id` - Edit a post
 - `DELETE /api/posts/:id` - Delete a post
 
+## Comments
+
+- `GET /api/comments` - Fetch relevant comments (for post or comment)
+- `POST /api/comments` - Add a comment to a post (comment or reply)
+- `PATCH /api/comments/:id` - Edit a comment
+- `DELETE /api/comments/:id` - Delete a comment
+
 ## Likes
 
 - `POST /api/likes` - Add a like to a post or comment
