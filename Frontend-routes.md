@@ -1,51 +1,51 @@
 ## Frontend Routes
 ### When Not logged in
 - `/`
-  - `splash`
+  - splash
 - `/login`
-  - `SessionForm`
+  - SessionForm
 -`/signup`
-  - `SessionForm`
-`
+  - SessionForm
+
 ### When logged in 
 
 - `/feed`
   - `feedComponent`
-   - `feedIndex`
+   - feedIndex
 
 - `/profile/:id` 
     - User profile page
     - User's activity feed(eduction, experience, skills, etc)
     - `ProfileComponent`
-      - `ProfileForm`
-      - `ProfileIndex`
+      - ProfileForm
+      - ProfileIndex
       
 - `/profile/:id/experiences` 
   - User's professional experiences show page
   - `ExperiencesComponent`
-    - `ExperiencesIndex`
-      - `ExperienceItem`
+    - ExperiencesIndex
+      - ExperienceItem
 
 - `/profile/:id/connections`
    - List of connection requests
    - `ConnectionsComponent`
-      - `ConnectionsIndex`
-        - `ConnectionItem`
+      - ConnectionsIndex
+        - ConnectionItem
 
 - `/profile/:id/:posts` 
   - User's post index page
   - `PostsComponent`
-     -  `PostForm`
-     -  `PostsIndex`
-         - `PostItem`
+     -  PostForm
+     -  PostsIndex
+         - PostItem
 
 - `/profile/:id/:postId` 
    - Details of a specific post
    - `/posts/:id/comments`
    - `CommentsComponent`
-      - `CommentForm`
-      - `CommentIndex`
-        - `CommentItem`
+      - CommentForm
+      - CommentIndex
+        - CommentItem
 
 
 
