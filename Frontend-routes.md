@@ -43,8 +43,8 @@
    - Details of a specific post
    - `/posts/:id/comments`
    - `CommentsComponent`
-     - `CommentForm`
-     - `CommentIndex'
+      - `CommentForm`
+      - `CommentIndex`
         - `CommentItem`
 
 
