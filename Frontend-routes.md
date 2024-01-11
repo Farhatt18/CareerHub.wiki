@@ -5,7 +5,7 @@
 - `/login`
   - SessionForm
 - `/signup`
-  - SessionForm
+  - SignUpForm
 
 ### When logged in 
 
