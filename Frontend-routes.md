@@ -4,7 +4,7 @@
   - splash
 - `/login`
   - SessionForm
--`/signup`
+- `/signup`
   - SessionForm
 
 ### When logged in 
