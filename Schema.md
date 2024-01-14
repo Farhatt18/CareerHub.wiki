@@ -29,6 +29,20 @@
 + `author_id` references `users`
 + `belongs_to: user`
 
+| column name | data type  | details                        |
+|-------------|------------|--------------------------------|
+| id          | bigint     | not null, primary key          |
+| user_id     | bigint     | not null, indexed, foreign_key |
+| post_id     | bigint     | not null, indexed, foreign_key |
+| body        | text       |                                |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
++ `user_id` references `users`
++ `post_id` references `posts`
++ index on `user_id, unique: true`
++ index on `post_id, unique: true`
++ `belongs_to: user`
++ `belongs_to: post`
 
 ## ***`Likes Table`***
 | column name | data type  | details                        |
