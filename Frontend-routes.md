@@ -19,12 +19,6 @@
     - `ProfileComponent`
       - ProfileForm
       - ProfileIndex
-      
-- `/profile/:id/experiences` 
-  - User's professional experiences show page
-  - `ExperiencesComponent`
-    - ExperiencesIndex
-      - ExperienceItem
 
 - `/profile/:id/connections`
    - List of connection requests
@@ -36,15 +30,14 @@
   - `PostsComponent`
      -  PostForm
      -  PostsIndex
-         - PostItem
+
 
 - `/profile/:id/:postId` 
    - Details of a specific post
    - `/posts/:id/comments`
    - `CommentsComponent`
       - CommentForm
-      - CommentIndex
-        - CommentItem
+
 
 
 
