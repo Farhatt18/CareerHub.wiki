@@ -17,40 +17,6 @@
 + `has-many : posts`
 + `has-many : likes`
 
-## ***`Profile Table`***
-| Column Name         | Data Type  | Details                                     |
-|----------------------|------------|---------------------------------------------|
-| id                   | BIGINT     | not null, Primary Key                       |
-| user_id              | BIGINT     | not null, foreign key                       |
-| first_name           | VARCHAR(50)|                                             |
-| last_name            | VARCHAR(50)|                                             |
-| profile_picture_url  | VARCHAR(255)|                                            |
-| bio                  | TEXT       |                                             |
-| skills               | TEXT       |                                             |
-| education            | TEXT       |                                             |
-| work_experience      | TEXT       |                                             |
-| achievements         | TEXT       |                                             |
-| privacy_settings     | TEXT       |                                             |
-| created_at           | datetime   | not null                                    |
-| updated_at           | datetime   | not null                                    |
-
-+ `user_id` references `users`
-+ `belongs_to: users`
-
-## Connections Table
-
-| Column Name         | Data Type  | Details                                     |
-|----------------------|------------|---------------------------------------------|
-| id                   | BIGINT     | not null, Primary Key                       |
-| user_id_1            | BIGINT     |                                             |
-| user_id_2            | BIGINT     |                                             |
-| status               | VARCHAR(50)| Default 'pending'                           |
-| created_at           | datatime | Not null                                    |
-
-+ `user_id_1` references `user_1`
-+ `user_id_2` references `user_2`
-
-
 ## ***`Posts Table`***
 | column name | data type  | details                        |
 |-------------|------------|--------------------------------|
@@ -78,6 +44,41 @@
 + index on `post_id, unique: true`
 + `belongs_to: user`
 + `belongs_to: post`
+
+## Connections Table
+
+| Column Name         | Data Type  | Details                                     |
+|----------------------|------------|---------------------------------------------|
+| id                   | BIGINT     | not null, Primary Key                       |
+| user_id_1            | BIGINT     |                                             |
+| user_id_2            | BIGINT     |                                             |
+| status               | VARCHAR(50)| Default 'pending'                           |
+| created_at           | datatime | Not null                                    |
+
++ `user_id_1` references `user_1`
++ `user_id_2` references `user_2`
+
+
+## ***`Profile Table`***
+| Column Name         | Data Type  | Details                                     |
+|----------------------|------------|---------------------------------------------|
+| id                   | BIGINT     | not null, Primary Key                       |
+| user_id              | BIGINT     | not null, foreign key                       |
+| first_name           | VARCHAR(50)|                                             |
+| last_name            | VARCHAR(50)|                                             |
+| profile_picture_url  | VARCHAR(255)|                                            |
+| bio                  | TEXT       |                                             |
+| skills               | TEXT       |                                             |
+| education            | TEXT       |                                             |
+| work_experience      | TEXT       |                                             |
+| achievements         | TEXT       |                                             |
+| privacy_settings     | TEXT       |                                             |
+| created_at           | datetime   | not null                                    |
+| updated_at           | datetime   | not null                                    |
+
++ `user_id` references `users`
++ `belongs_to: users`
+
 
 
 
