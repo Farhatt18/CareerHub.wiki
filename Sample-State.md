@@ -88,14 +88,14 @@
   posts: {
     1: {
       id: 1,
-      author_id: 1,
-      content: "Excited to join the local running club!",
+      user_id: 1,
+      body: "Excited to join the local running club!",
 
     },
     2: {
       id: 2,
-      author_id: 2,
-      content: "Just completed a thrilling mountain biking trail!",
+      user_id: 2,
+      body: "Just completed a thrilling mountain biking trail!",
     }
   },
   likes: {
